@@ -3,7 +3,6 @@ node_modules
 public/build
 /build
 .DS_Store
-.env*
 !.env.sample
 .vercel
 .output
@@ -23,3 +22,7 @@ app/data
 
 # log files
 *.log
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

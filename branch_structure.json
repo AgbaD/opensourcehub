@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "discord-verification",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "discord-verification": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "discord-verification",
+    "origin"
+  ]
+}

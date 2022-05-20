@@ -10,15 +10,15 @@
     "remix"
   ],
   "scripts": {
-    "build": "yarn run dev:projects && yarn run build:css && remix build",
-    "build:css": "postcss styles --base styles --dir app/styles",
-    "dev": "yarn run dev:projects && concurrently \"yarn run dev:css\" \"remix dev\"",
-    "dev:css": "postcss styles --base styles --dir app/styles -w",
-    "dev:projects": "npx ts-node app/utils/parse-projects.ts",
-    "start": "remix-serve build",
+    "build": "node init && yarn run dev:projects && yarn run build:css && remix build",
+    "build:css": "node init && postcss styles --base styles --dir app/styles",
+    "dev": "node init && yarn run dev:projects && concurrently \"yarn run dev:css\" \"remix dev\"",
+    "dev:css": "node init && postcss styles --base styles --dir app/styles -w",
+    "dev:projects": "node init && npx ts-node app/utils/parse-projects.ts",
+    "start": "node init && remix-serve build",
     "test": "jest",
     "test:watch": "jest --watch",
-    "dev:firebase": "npx firebase emulators:start --project development --only auth,firestore --import seed"
+    "dev:firebase": "node init && npx firebase emulators:start --project development --only auth,firestore --import seed"
   },
   "dependencies": {
     "@mdx-js/react": "1.6.22",

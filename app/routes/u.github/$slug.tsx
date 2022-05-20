@@ -142,7 +142,7 @@ const ProfilePage: FC = () => {
                   </div>
                 ) : (
                   <Form action="/api/discord-auth-url" method="post">
-                    <Button type="submit">Verify on Discord</Button>
+                    <Button type="submit">Verify with Discord</Button>
                   </Form>
                 )}
               </div>
